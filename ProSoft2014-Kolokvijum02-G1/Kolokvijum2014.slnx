@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Common/Common.csproj" />
+  <Project Path="KlijentAppSolution/KlijentAppSolution.csproj" />
+  <Project Path="ServerAppKolokvijum/ServerAppKolokvijum.csproj" />
+</Solution>

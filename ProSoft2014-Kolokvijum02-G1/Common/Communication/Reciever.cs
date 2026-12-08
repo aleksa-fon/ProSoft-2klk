@@ -1,0 +1,29 @@
+﻿using System.Net.Sockets;
+using System.Text.Json;
+
+namespace Common.Communication
+{
+    public class Reciever
+    {
+        private StreamReader reader;
+
+        public Reciever(Socket socket)
+        {
+            reader = new StreamReader(new NetworkStream(socket));
+        }
+
+        public T Receive<T>()
+        {
+            string json = reader.ReadLine();
+            if (json == null)
+                throw new IOException("Veza je prekinuta.");
+
+            return JsonSerializer.Deserialize<T>(json);
+        }
+
+        public static T Convert<T>(object obj)
+        {
+            return ((JsonElement)obj).Deserialize<T>();
+        }
+    }
+}
