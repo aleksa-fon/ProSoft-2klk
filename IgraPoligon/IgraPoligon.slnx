@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Common/Common.csproj" Id="530ea107-de39-4e33-a30b-d1f8f5c3e5a0" />
+  <Project Path="Klijent/Klijent.csproj" Id="f67343d1-8265-4c6c-b81c-cfdf8116e84c" />
+  <Project Path="Server/Server.csproj" Id="d154af25-13c4-47bf-af5f-05cd278bce6d" />
+</Solution>
